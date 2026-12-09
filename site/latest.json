@@ -1,278 +1,62 @@
 {
-  "this": "2026-12-01",
-  "previous": "2026-11-24",
-  "total": 109,
+  "this": "2026-12-08",
+  "previous": "2026-12-01",
+  "total": 114,
   "added": [
     {
-      "id": "HO00009924",
-      "slug": "ai-artificial-intelligence-25th-anniversary",
-      "title": "Ai Artificial Intelligence 25TH Anniversary",
-      "url": "https://www.odeon.co.uk/films/ai-artificial-intelligence-25th-anniversary/HO00009924/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009924?width=400",
-      "poster_source": "odeon",
-      "release_label": null,
-      "release_iso": null,
-      "added_iso": "2026-12-01"
-    },
-    {
-      "id": "HO00009928",
-      "slug": "chao-sub",
-      "title": "Chao Sub",
-      "url": "https://www.odeon.co.uk/films/chao-sub/HO00009928/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009928?width=400",
-      "poster_source": "odeon",
-      "release_label": null,
-      "release_iso": null,
-      "added_iso": "2026-12-01"
-    },
-    {
-      "id": "HO00001425",
-      "slug": "conferencing-2-hour",
-      "title": "Conferencing 2 Hour",
-      "url": "https://www.odeon.co.uk/films/conferencing-2-hour/HO00001425/",
+      "id": "HO00001426",
+      "slug": "conferencing-3-hour",
+      "title": "Conferencing 3 Hour",
+      "url": "https://www.odeon.co.uk/films/conferencing-3-hour/HO00001426/",
       "poster": null,
       "poster_source": null,
       "release_label": null,
       "release_iso": null,
-      "added_iso": "2026-12-01"
+      "added_iso": "2026-09-08"
     },
     {
-      "id": "HO00009912",
-      "slug": "eetha",
-      "title": "Eetha",
-      "url": "https://www.odeon.co.uk/films/eetha/HO00009912/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009912?width=400",
+      "id": "HO00009943",
+      "slug": "family-boy",
+      "title": "Family Boy",
+      "url": "https://www.odeon.co.uk/films/family-boy/HO00009943/",
+      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009943?width=400",
       "poster_source": "odeon",
       "release_label": null,
       "release_iso": null,
-      "added_iso": "2026-12-01"
+      "added_iso": "2026-12-08"
     },
     {
-      "id": "HO00009919",
-      "slug": "idupu-kayitham",
-      "title": "Idupu Kayitham",
-      "url": "https://www.odeon.co.uk/films/idupu-kayitham/HO00009919/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009919?width=400",
-      "poster_source": "odeon",
-      "release_label": null,
-      "release_iso": null,
-      "added_iso": "2026-12-01"
-    },
-    {
-      "id": "HO00009910",
-      "slug": "maatrubhumi-may-war-rest-in-peace",
-      "title": "Maatrubhumi May War Rest in Peace",
-      "url": "https://www.odeon.co.uk/films/maatrubhumi-may-war-rest-in-peace/HO00009910/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009910?width=400",
-      "poster_source": "odeon",
-      "release_label": null,
-      "release_iso": null,
-      "added_iso": "2026-12-01"
-    },
-    {
-      "id": "HO00009930",
-      "slug": "makkal-kaavalan",
-      "title": "Makkal Kaavalan",
-      "url": "https://www.odeon.co.uk/films/makkal-kaavalan/HO00009930/",
-      "poster": "https://image.tmdb.org/t/p/w500/jJfKOTpZEquF6Z8ETwGMnAdUoug.jpg",
+      "id": "HO00009936",
+      "slug": "godzilla-minus-zero-minus-color",
+      "title": "Godzilla Minus Zero Minus Color",
+      "url": "https://www.odeon.co.uk/films/godzilla-minus-zero-minus-color/HO00009936/",
+      "poster": "https://image.tmdb.org/t/p/w500/2E2WTX0TJEflAged6kzErwqX1kt.jpg",
       "poster_source": "tmdb",
       "release_label": null,
       "release_iso": null,
-      "added_iso": "2026-12-01"
+      "added_iso": "2026-12-08"
     },
     {
-      "id": "HO00009927",
-      "slug": "many-many-happy-returns",
-      "title": "Many Many Happy Returns",
-      "url": "https://www.odeon.co.uk/films/many-many-happy-returns/HO00009927/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009927?width=400",
+      "id": "HO00009944",
+      "slug": "gursheed-mohamad-singh",
+      "title": "Gursheed Mohamad Singh",
+      "url": "https://www.odeon.co.uk/films/gursheed-mohamad-singh/HO00009944/",
+      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009944?width=400",
       "poster_source": "odeon",
       "release_label": null,
       "release_iso": null,
-      "added_iso": "2026-12-01"
+      "added_iso": "2026-12-08"
     },
     {
-      "id": "HO00009932",
-      "slug": "mayan",
-      "title": "Mayan",
-      "url": "https://www.odeon.co.uk/films/mayan/HO00009932/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009932?width=400",
+      "id": "HO00009941",
+      "slug": "hello-kadhal",
+      "title": "Hello Kadhal",
+      "url": "https://www.odeon.co.uk/films/hello-kadhal/HO00009941/",
+      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009941?width=400",
       "poster_source": "odeon",
       "release_label": null,
       "release_iso": null,
-      "added_iso": "2026-12-01"
-    },
-    {
-      "id": "HO00009923",
-      "slug": "mulholland-drive",
-      "title": "Mulholland Drive",
-      "url": "https://www.odeon.co.uk/films/mulholland-drive/HO00009923/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009923?width=400",
-      "poster_source": "odeon",
-      "release_label": null,
-      "release_iso": null,
-      "added_iso": "2026-12-01"
-    },
-    {
-      "id": "HO00005934",
-      "slug": "oceans-eleven-4k-restoration",
-      "title": "Oceans Eleven 4K Restoration",
-      "url": "https://www.odeon.co.uk/films/oceans-eleven-4k-restoration/HO00005934/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00005934?width=400",
-      "poster_source": "odeon",
-      "release_label": null,
-      "release_iso": null,
-      "added_iso": "2026-12-01"
-    },
-    {
-      "id": "HO00008246",
-      "slug": "project-hail-mary",
-      "title": "Project Hail Mary",
-      "url": "https://www.odeon.co.uk/films/project-hail-mary/HO00008246/",
-      "poster": "https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
-      "poster_source": "tmdb",
-      "release_label": null,
-      "release_iso": null,
-      "added_iso": "2026-12-01"
-    },
-    {
-      "id": "HO00009917",
-      "slug": "przepis-na-swieta",
-      "title": "Przepis Na Swieta",
-      "url": "https://www.odeon.co.uk/films/przepis-na-swieta/HO00009917/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009917?width=400",
-      "poster_source": "odeon",
-      "release_label": null,
-      "release_iso": null,
-      "added_iso": "2026-12-01"
-    },
-    {
-      "id": "HO00009922",
-      "slug": "the-fast-and-the-furious-25th-anniversary",
-      "title": "The Fast and the Furious 25TH Anniversary",
-      "url": "https://www.odeon.co.uk/films/the-fast-and-the-furious-25th-anniversary/HO00009922/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009922?width=400",
-      "poster_source": "odeon",
-      "release_label": null,
-      "release_iso": null,
-      "added_iso": "2026-12-01"
-    },
-    {
-      "id": "HO00009915",
-      "slug": "train",
-      "title": "Train",
-      "url": "https://www.odeon.co.uk/films/train/HO00009915/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009915?width=400",
-      "poster_source": "odeon",
-      "release_label": null,
-      "release_iso": null,
-      "added_iso": "2026-12-01"
-    }
-  ],
-  "removed": [
-    {
-      "id": "HO00009879",
-      "slug": "70-syaal",
-      "title": "70 Syaal",
-      "url": "https://www.odeon.co.uk/films/70-syaal/HO00009879/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009879?width=400",
-      "poster_source": "odeon"
-    },
-    {
-      "id": "HO00009868",
-      "slug": "aakasamlo-oka-tara-telugu",
-      "title": "Aakasamlo Oka Tara Telugu",
-      "url": "https://www.odeon.co.uk/films/aakasamlo-oka-tara-telugu/HO00009868/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009868?width=400",
-      "poster_source": "odeon"
-    },
-    {
-      "id": "HO00009857",
-      "slug": "american-doctor",
-      "title": "American Doctor",
-      "url": "https://www.odeon.co.uk/films/american-doctor/HO00009857/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009857?width=400",
-      "poster_source": "odeon"
-    },
-    {
-      "id": "HO00009839",
-      "slug": "bachelor-party-deux",
-      "title": "Bachelor Party Deux",
-      "url": "https://www.odeon.co.uk/films/bachelor-party-deux/HO00009839/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009839?width=400",
-      "poster_source": "odeon"
-    },
-    {
-      "id": "HO00009850",
-      "slug": "blood-money",
-      "title": "Blood Money",
-      "url": "https://www.odeon.co.uk/films/blood-money/HO00009850/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009850?width=400",
-      "poster_source": "odeon"
-    },
-    {
-      "id": "HO00009802",
-      "slug": "chicken-shop-date-the-final-series",
-      "title": "Chicken Shop Date the Final Series",
-      "url": "https://www.odeon.co.uk/films/chicken-shop-date-the-final-series/HO00009802/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009802?width=400",
-      "poster_source": "odeon"
-    },
-    {
-      "id": "HO00009141",
-      "slug": "coyote-vs-acme",
-      "title": "Coyote vs Acme",
-      "url": "https://www.odeon.co.uk/films/coyote-vs-acme/HO00009141/",
-      "poster": "https://image.tmdb.org/t/p/w500/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
-      "poster_source": "tmdb"
-    },
-    {
-      "id": "HO00009550",
-      "slug": "doctor-who-the-satan-pit",
-      "title": "Doctor Who the Satan Pit",
-      "url": "https://www.odeon.co.uk/films/doctor-who-the-satan-pit/HO00009550/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009550?width=400",
-      "poster_source": "odeon"
-    },
-    {
-      "id": "HO00009838",
-      "slug": "ene-repeat",
-      "title": "Ene Repeat",
-      "url": "https://www.odeon.co.uk/films/ene-repeat/HO00009838/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009838?width=400",
-      "poster_source": "odeon"
-    },
-    {
-      "id": "HO00009831",
-      "slug": "fjord",
-      "title": "Fjord",
-      "url": "https://www.odeon.co.uk/films/fjord/HO00009831/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009831?width=400",
-      "poster_source": "odeon"
-    },
-    {
-      "id": "HO00009672",
-      "slug": "george-michael-the-faith-tour",
-      "title": "George Michael the Faith Tour",
-      "url": "https://www.odeon.co.uk/films/george-michael-the-faith-tour/HO00009672/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009672?width=400",
-      "poster_source": "odeon"
-    },
-    {
-      "id": "HO00009873",
-      "slug": "hail-mary",
-      "title": "Hail Mary",
-      "url": "https://www.odeon.co.uk/films/hail-mary/HO00009873/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009873?width=400",
-      "poster_source": "odeon"
-    },
-    {
-      "id": "HO00009115",
-      "slug": "heart-of-the-beast",
-      "title": "Heart of the Beast",
-      "url": "https://www.odeon.co.uk/films/heart-of-the-beast/HO00009115/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009115?width=400",
-      "poster_source": "odeon"
+      "added_iso": "2026-12-08"
     },
     {
       "id": "HO00009031",
@@ -280,71 +64,65 @@
       "title": "How to Rob a Bank",
       "url": "https://www.odeon.co.uk/films/how-to-rob-a-bank/HO00009031/",
       "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009031?width=400",
-      "poster_source": "odeon"
+      "poster_source": "odeon",
+      "release_label": null,
+      "release_iso": null,
+      "added_iso": "2026-09-08"
     },
     {
-      "id": "HO00009751",
-      "slug": "ken-russells-the-devils",
-      "title": "Ken Russells the Devils",
-      "url": "https://www.odeon.co.uk/films/ken-russells-the-devils/HO00009751/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009751?width=400",
-      "poster_source": "odeon"
+      "id": "HO00009947",
+      "slug": "kabhi-khushi-kabhie-gham",
+      "title": "Kabhi Khushi Kabhie Gham",
+      "url": "https://www.odeon.co.uk/films/kabhi-khushi-kabhie-gham/HO00009947/",
+      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009947?width=400",
+      "poster_source": "odeon",
+      "release_label": null,
+      "release_iso": null,
+      "added_iso": "2026-12-08"
     },
     {
-      "id": "HO00009855",
-      "slug": "nasza-rewolucja",
-      "title": "Nasza Rewolucja",
-      "url": "https://www.odeon.co.uk/films/nasza-rewolucja/HO00009855/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009855?width=400",
-      "poster_source": "odeon"
+      "id": "HO00009939",
+      "slug": "mr-bhaarath",
+      "title": "Mr Bhaarath",
+      "url": "https://www.odeon.co.uk/films/mr-bhaarath/HO00009939/",
+      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009939?width=400",
+      "poster_source": "odeon",
+      "release_label": null,
+      "release_iso": null,
+      "added_iso": "2026-12-08"
     },
     {
-      "id": "HO00009848",
-      "slug": "nmixx-1st-world-tour-ep-1-zero-frontier-live",
-      "title": "Nmixx 1ST World Tour Ep 1 Zero Frontier Live",
-      "url": "https://www.odeon.co.uk/films/nmixx-1st-world-tour-ep-1-zero-frontier-live/HO00009848/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009848?width=400",
-      "poster_source": "odeon"
+      "id": "HO00009948",
+      "slug": "narnia-the-magicians-nephew",
+      "title": "Narnia the Magicians Nephew",
+      "url": "https://www.odeon.co.uk/films/narnia-the-magicians-nephew/HO00009948/",
+      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009948?width=400",
+      "poster_source": "odeon",
+      "release_label": null,
+      "release_iso": null,
+      "added_iso": "2026-12-08"
     },
     {
-      "id": "HO00009862",
-      "slug": "om-chapter-1-udhiram-the-blood-wood-tamil",
-      "title": "Om Chapter 1 Udhiram the Blood Wood Tamil",
-      "url": "https://www.odeon.co.uk/films/om-chapter-1-udhiram-the-blood-wood-tamil/HO00009862/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009862?width=400",
-      "poster_source": "odeon"
+      "id": "HO00009950",
+      "slug": "persona-rerelease",
+      "title": "Persona Rerelease",
+      "url": "https://www.odeon.co.uk/films/persona-rerelease/HO00009950/",
+      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009950?width=400",
+      "poster_source": "odeon",
+      "release_label": null,
+      "release_iso": null,
+      "added_iso": "2026-12-08"
     },
     {
-      "id": "HO00009866",
-      "slug": "om-chapter-1-udhiram-the-blood-wood-telugu",
-      "title": "Om Chapter 1 Udhiram the Blood Wood Telugu",
-      "url": "https://www.odeon.co.uk/films/om-chapter-1-udhiram-the-blood-wood-telugu/HO00009866/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009866?width=400",
-      "poster_source": "odeon"
-    },
-    {
-      "id": "HO00009765",
-      "slug": "on-demand-looking-up",
-      "title": "On Demand Looking Up",
-      "url": "https://www.odeon.co.uk/films/on-demand-looking-up/HO00009765/",
-      "poster": null,
-      "poster_source": null
-    },
-    {
-      "id": "HO00009244",
-      "slug": "practical-magic-2",
-      "title": "Practical Magic 2",
-      "url": "https://www.odeon.co.uk/films/practical-magic-2/HO00009244/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009244?width=400",
-      "poster_source": "odeon"
-    },
-    {
-      "id": "HO00009896",
-      "slug": "prempaatta",
-      "title": "Prempaatta",
-      "url": "https://www.odeon.co.uk/films/prempaatta/HO00009896/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009896?width=400",
-      "poster_source": "odeon"
+      "id": "HO00009945",
+      "slug": "project-hail-mary",
+      "title": "Project Hail Mary",
+      "url": "https://www.odeon.co.uk/films/project-hail-mary/HO00009945/",
+      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009945?width=400",
+      "poster_source": "odeon",
+      "release_label": null,
+      "release_iso": null,
+      "added_iso": "2026-12-08"
     },
     {
       "id": "HO00009713",
@@ -352,31 +130,21 @@
       "title": "Ramayana Malayalam",
       "url": "https://www.odeon.co.uk/films/ramayana-malayalam/HO00009713/",
       "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009713?width=400",
-      "poster_source": "odeon"
+      "poster_source": "odeon",
+      "release_label": null,
+      "release_iso": null,
+      "added_iso": "2026-10-20"
     },
     {
-      "id": "HO00009187",
-      "slug": "sathyavin-savithri",
-      "title": "Sathyavin Savithri",
-      "url": "https://www.odeon.co.uk/films/sathyavin-savithri/HO00009187/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009187?width=400",
-      "poster_source": "odeon"
-    },
-    {
-      "id": "HO00005888",
-      "slug": "scream-unseen-24-november",
-      "title": "Scream Unseen 24 November",
-      "url": "https://www.odeon.co.uk/films/scream-unseen-24-november/HO00005888/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00005888?width=400",
-      "poster_source": "odeon"
-    },
-    {
-      "id": "HO00001354",
-      "slug": "screen-hire-3-hours",
-      "title": "Screen Hire 3 Hours",
-      "url": "https://www.odeon.co.uk/films/screen-hire-3-hours/HO00001354/",
-      "poster": null,
-      "poster_source": null
+      "id": "HO00009935",
+      "slug": "santiago-the-camino-therapy",
+      "title": "Santiago the Camino Therapy",
+      "url": "https://www.odeon.co.uk/films/santiago-the-camino-therapy/HO00009935/",
+      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009935?width=400",
+      "poster_source": "odeon",
+      "release_label": null,
+      "release_iso": null,
+      "added_iso": "2026-12-08"
     },
     {
       "id": "HO00008754",
@@ -384,54 +152,121 @@
       "title": "Shaun the Sheep the Beast of Mossy Bottom",
       "url": "https://www.odeon.co.uk/films/shaun-the-sheep-the-beast-of-mossy-bottom/HO00008754/",
       "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00008754?width=400",
+      "poster_source": "odeon",
+      "release_label": null,
+      "release_iso": null,
+      "added_iso": "2026-09-08"
+    },
+    {
+      "id": "HO00009952",
+      "slug": "sundure-jatra",
+      "title": "Sundure Jatra",
+      "url": "https://www.odeon.co.uk/films/sundure-jatra/HO00009952/",
+      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009952?width=400",
+      "poster_source": "odeon",
+      "release_label": null,
+      "release_iso": null,
+      "added_iso": "2026-12-08"
+    },
+    {
+      "id": "HO00009035",
+      "slug": "the-odyssey-70mm",
+      "title": "The Odyssey 70MM",
+      "url": "https://www.odeon.co.uk/films/the-odyssey-70mm/HO00009035/",
+      "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "poster_source": "tmdb",
+      "release_label": null,
+      "release_iso": null,
+      "added_iso": "2026-09-08"
+    }
+  ],
+  "removed": [
+    {
+      "id": "HO00009924",
+      "slug": "ai-artificial-intelligence-25th-anniversary",
+      "title": "Ai Artificial Intelligence 25TH Anniversary",
+      "url": "https://www.odeon.co.uk/films/ai-artificial-intelligence-25th-anniversary/HO00009924/",
+      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009924?width=400",
       "poster_source": "odeon"
     },
     {
-      "id": "HO00005850",
-      "slug": "tabby-mctat-plus-the-room-on-the-broom",
-      "title": "Tabby Mctat Plus the Room on the Broom",
-      "url": "https://www.odeon.co.uk/films/tabby-mctat-plus-the-room-on-the-broom/HO00005850/",
-      "poster": null,
-      "poster_source": null
-    },
-    {
-      "id": "HO00009887",
-      "slug": "the-cat-in-the-hat-in-aid-of-medicinema",
-      "title": "The Cat in the Hat in Aid of Medicinema",
-      "url": "https://www.odeon.co.uk/films/the-cat-in-the-hat-in-aid-of-medicinema/HO00009887/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009887?width=400",
+      "id": "HO00009707",
+      "slug": "andrew-lloyd-webber-s-starlight-express",
+      "title": "Andrew Lloyd Webber's Starlight Express",
+      "url": "https://www.odeon.co.uk/films/andrew-lloyd-webber-s-starlight-express/HO00009707/",
+      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009707?width=400",
       "poster_source": "odeon"
     },
     {
-      "id": "HO00009818",
-      "slug": "the-four-world-premiere",
-      "title": "The Four World Premiere",
-      "url": "https://www.odeon.co.uk/films/the-four-world-premiere/HO00009818/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009818?width=400",
+      "id": "HO00009845",
+      "slug": "bhogi",
+      "title": "Bhogi",
+      "url": "https://www.odeon.co.uk/films/bhogi/HO00009845/",
+      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009845?width=400",
       "poster_source": "odeon"
     },
     {
-      "id": "HO00009853",
-      "slug": "the-match",
-      "title": "The Match",
-      "url": "https://www.odeon.co.uk/films/the-match/HO00009853/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009853?width=400",
+      "id": "HO00009928",
+      "slug": "chao-sub",
+      "title": "Chao Sub",
+      "url": "https://www.odeon.co.uk/films/chao-sub/HO00009928/",
+      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009928?width=400",
       "poster_source": "odeon"
     },
     {
-      "id": "HO00009790",
-      "slug": "touche",
-      "title": "Touche",
-      "url": "https://www.odeon.co.uk/films/touche/HO00009790/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009790?width=400",
+      "id": "HO00009898",
+      "slug": "cosmic-samson",
+      "title": "Cosmic Samson",
+      "url": "https://www.odeon.co.uk/films/cosmic-samson/HO00009898/",
+      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009898?width=400",
       "poster_source": "odeon"
     },
     {
-      "id": "HO00009500",
-      "slug": "were-going-on-a-bear-huntplustiger-who-came-to",
-      "title": "Were Going on a Bear Huntplustiger Who Came to",
-      "url": "https://www.odeon.co.uk/films/were-going-on-a-bear-huntplustiger-who-came-to/HO00009500/",
-      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009500?width=400",
+      "id": "HO00009049",
+      "slug": "met-opera-2026-27-samson-et-dalila",
+      "title": "Met Opera 2026 27 Samson Et Dalila",
+      "url": "https://www.odeon.co.uk/films/met-opera-2026-27-samson-et-dalila/HO00009049/",
+      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009049?width=400",
+      "poster_source": "odeon"
+    },
+    {
+      "id": "HO00008565",
+      "slug": "minions-monsters",
+      "title": "Minions Monsters",
+      "url": "https://www.odeon.co.uk/films/minions-monsters/HO00008565/",
+      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00008565?width=400",
+      "poster_source": "odeon"
+    },
+    {
+      "id": "HO00009923",
+      "slug": "mulholland-drive",
+      "title": "Mulholland Drive",
+      "url": "https://www.odeon.co.uk/films/mulholland-drive/HO00009923/",
+      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009923?width=400",
+      "poster_source": "odeon"
+    },
+    {
+      "id": "HO00009397",
+      "slug": "odeon-pride-nights-we-will-find-happiness",
+      "title": "Odeon Pride Nights We Will Find Happiness",
+      "url": "https://www.odeon.co.uk/films/odeon-pride-nights-we-will-find-happiness/HO00009397/",
+      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009397?width=400",
+      "poster_source": "odeon"
+    },
+    {
+      "id": "HO00008246",
+      "slug": "project-hail-mary",
+      "title": "Project Hail Mary",
+      "url": "https://www.odeon.co.uk/films/project-hail-mary/HO00008246/",
+      "poster": "https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+      "poster_source": "tmdb"
+    },
+    {
+      "id": "HO00009711",
+      "slug": "ramayana-tamil",
+      "title": "Ramayana Tamil",
+      "url": "https://www.odeon.co.uk/films/ramayana-tamil/HO00009711/",
+      "poster": "https://vwc.odeon.co.uk/CDN/media/entity/get/FilmPosterGraphic/HO00009711?width=400",
       "poster_source": "odeon"
     }
   ]
